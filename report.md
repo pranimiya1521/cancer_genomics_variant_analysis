@@ -179,7 +179,7 @@ All in all, the analysis identified a small list of possible somatic SVs but non
 
 ### 5.2 Code
 
-The code was run on the IBU cluster, with SLURM and apptainer containers. The class reservation was used for most of the scripts. All the scripts, along with any accompanying bash scripts for running on the cluster, can be found in the github repo: 
+The code was run on the IBU cluster, with SLURM and apptainer containers. The class reservation was used for most of the scripts. All the scripts, along with any accompanying bash scripts for running on the cluster, can be found in the Github repo: https://github.com/pranimiya1521/cancer_genomics_variant_analysis/blob/main/report.md
 
 ### Copying data from course cluster (`01_copy_data.sh`)
 
